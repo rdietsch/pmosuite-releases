@@ -16,7 +16,20 @@
       },
       "severity": "feature",
       "changelog": "changelogs/estimator/1.9.7.md"
+    },
+    {
+      "id": "suite",
+      "version": "3.14.1",
+      "images": {
+        "api": "ghcr.io/rdietsch/pmosuite-api@sha256:d7443a21d02d4d8cc292240480b856e6352642982aa68cb7ac2f4be2f09bb53b",
+        "web": "ghcr.io/rdietsch/pmosuite-web@sha256:ddfd2bc7616f4b72fdb9befde092cdf423e13fcb1151d0f4aa8a4f9a46d3c310"
+      },
+      "requires": {},
+      "min_upgrade_from": "3.0.0",
+      "migrations": {},
+      "severity": "feature",
+      "changelog": "changelogs/suite/3.14.1.md"
     }
   ],
-  "released_at": "2026-11-24T22:13:58Z"
+  "released_at": "2026-11-30T18:57:48Z"
 }
