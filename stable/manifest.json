@@ -4,10 +4,10 @@
   "modules": [
     {
       "id": "estimator",
-      "version": "1.9.7",
+      "version": "1.14.0",
       "images": {
-        "api": "ghcr.io/rdietsch/pmosuite-estimator-api@sha256:5b4d55a745bb6b6661318085a64e00c075397cb01682811610857f3c9b047b81",
-        "web": "ghcr.io/rdietsch/pmosuite-estimator-web@sha256:8a90d777046db8173c1a83d2d78a354535e4236d52672f346952833d45438906"
+        "api": "ghcr.io/rdietsch/pmosuite-estimator-api@sha256:f80aba30a9d309d3b6834977779653b7f784bdd218aae596c70f7b05a67894d2",
+        "web": "ghcr.io/rdietsch/pmosuite-estimator-web@sha256:7bfb44ad4ff385f89c837c6959cf8fb7d27f280b99382e49929264768788044f"
       },
       "requires": {},
       "min_upgrade_from": "1.9.6",
@@ -15,7 +15,7 @@
         "alembic_head": "c9d1e2f3a4b7"
       },
       "severity": "feature",
-      "changelog": "changelogs/estimator/1.9.7.md"
+      "changelog": "changelogs/estimator/1.14.0.md"
     },
     {
       "id": "suite",
@@ -31,5 +31,5 @@
       "changelog": "changelogs/suite/3.14.3.md"
     }
   ],
-  "released_at": "2026-12-01T13:18:25Z"
+  "released_at": "2026-12-01T13:23:41Z"
 }
