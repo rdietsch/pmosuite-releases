@@ -19,17 +19,17 @@
     },
     {
       "id": "suite",
-      "version": "3.14.4",
+      "version": "3.15.0",
       "images": {
-        "api": "ghcr.io/rdietsch/pmosuite-api@sha256:e59659645a71c8f86360e7b8584aedc1c66d76986eb829a735971cb2c92bead4",
-        "web": "ghcr.io/rdietsch/pmosuite-web@sha256:d7a38074ea5a6974cd2705699d01d538993e25fa2a1397d049a77fdde7615786"
+        "api": "ghcr.io/rdietsch/pmosuite-api@sha256:152daef116c1bc9e9f33e1814e5c9590c1291f64cfc5e7cc853eb1884b5fd76e",
+        "web": "ghcr.io/rdietsch/pmosuite-web@sha256:84d0cf07daa5f628bf0a137e9d206cd0def9cfc0e08392a3ebd5e5597bf17dc4"
       },
       "requires": {},
       "min_upgrade_from": "3.0.0",
       "migrations": {},
       "severity": "feature",
-      "changelog": "changelogs/suite/3.14.4.md"
+      "changelog": "changelogs/suite/3.15.0.md"
     }
   ],
-  "released_at": "2026-12-01T15:00:38Z"
+  "released_at": "2026-12-02T19:50:00Z"
 }
