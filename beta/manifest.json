@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "channel": "beta",
+  "modules": [
+    {
+      "id": "suite",
+      "version": "3.15.2",
+      "images": {
+        "api": "ghcr.io/rdietsch/pmosuite-api@sha256:fd8fcd97c1581feb447e64e025f280726455aa1395d436063605a3011053b1ea",
+        "web": "ghcr.io/rdietsch/pmosuite-web@sha256:67b5202789fddbe1235f0a5e1147ec6ba794db4073126d4a813f0e1c0baadc44"
+      },
+      "requires": {},
+      "min_upgrade_from": "3.0.0",
+      "migrations": {},
+      "severity": "feature",
+      "changelog": "changelogs/suite/3.15.2.md"
+    }
+  ],
+  "released_at": "2026-12-04T02:02:27Z"
+}
