@@ -4,17 +4,19 @@
   "modules": [
     {
       "id": "suite",
-      "version": "3.21.3",
+      "version": "3.22.0",
       "images": {
-        "api": "ghcr.io/rdietsch/pmosuite-api@sha256:71ed267714262a01483564dc7f4fd0cb1f6af09b9aea8970f303133f8f5a2a22",
-        "web": "ghcr.io/rdietsch/pmosuite-web@sha256:a5be3b5b3af1d22345359b5d8af1c3a0beaa9d1a5f43f8539a24ef8adad3433b"
+        "api": "ghcr.io/rdietsch/pmosuite-api@sha256:bf8f45cb12dbc1d8ca3360121068aac063051fb7da5dd2c4b411dd0f0e61e64a",
+        "web": "ghcr.io/rdietsch/pmosuite-web@sha256:9fac197c88af44bebef7c199265427343b7369794ba2bf198fdb4673a269f8a1",
+        "timesheets_api": "ghcr.io/rdietsch/pmosuite-timesheets-api@sha256:f0410c3429d2bc67922ec6aa23b3bbea4b59d878d05337d1708b4726182aec36",
+        "timesheets_web": "ghcr.io/rdietsch/pmosuite-timesheets-web@sha256:2a880b96d8df290718e76486c362fc35ae2bf5da3ad802ec980d8cfd25e1d2e6"
       },
       "requires": {},
       "min_upgrade_from": "3.0.0",
       "migrations": {},
       "severity": "feature",
-      "changelog": "changelogs/suite/3.21.3.md"
+      "changelog": "changelogs/suite/3.22.0.md"
     }
   ],
-  "released_at": "2026-12-05T03:00:38Z"
+  "released_at": "2026-12-05T05:15:18Z"
 }
