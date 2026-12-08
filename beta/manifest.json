@@ -4,19 +4,19 @@
   "modules": [
     {
       "id": "suite",
-      "version": "3.35.3",
+      "version": "3.35.4",
       "images": {
-        "api": "ghcr.io/rdietsch/pmosuite-api@sha256:a271fddded4c06d3dd892d5aeb8102cec7b78b54d603f2230d2c8683c4b63970",
-        "web": "ghcr.io/rdietsch/pmosuite-web@sha256:71305a899df1438779898c0baabaf5f57ebeff720453694fd8ff24c27fe3ea83",
-        "timesheets_api": "ghcr.io/rdietsch/pmosuite-timesheets-api@sha256:e50f26e51e6a98e66c8a777bd5c81c339a6e5c666125337750e7afafc8d0c0a8",
-        "timesheets_web": "ghcr.io/rdietsch/pmosuite-timesheets-web@sha256:fe301f26cea3dbd528da7e1d4e363830ad997c0ec7442a2ceac73a107a34cca7"
+        "api": "ghcr.io/rdietsch/pmosuite-api@sha256:85178f9e2889417f70ca7d19fe5fd17264e6910e885cc39f25f7f6eb29736e92",
+        "web": "ghcr.io/rdietsch/pmosuite-web@sha256:2ddbf3b2a8667c47cb192ffb2d95a1acaf505c601bbe21cc47ee37269b6420b9",
+        "timesheets_api": "ghcr.io/rdietsch/pmosuite-timesheets-api@sha256:eb83f4f37e0decdbbe56797193337a5846502f19488ad6ea9ebd3e63892808aa",
+        "timesheets_web": "ghcr.io/rdietsch/pmosuite-timesheets-web@sha256:6b63e0f5d16b1c0b5df19bc52f3e32cb4b4f45749964b70cfe08a74b14f92de3"
       },
       "requires": {},
       "min_upgrade_from": "3.0.0",
       "migrations": {},
       "severity": "feature",
-      "changelog": "changelogs/suite/3.35.3.md"
+      "changelog": "changelogs/suite/3.35.4.md"
     }
   ],
-  "released_at": "2026-12-08T16:46:11Z"
+  "released_at": "2026-12-08T17:05:39Z"
 }
