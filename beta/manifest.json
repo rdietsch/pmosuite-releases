@@ -3,6 +3,21 @@
   "channel": "beta",
   "modules": [
     {
+      "id": "estimator",
+      "version": "1.15.0",
+      "images": {
+        "api": "ghcr.io/rdietsch/pmosuite-estimator-api@sha256:3cee4ad8fe33c41234f5b45f4e94dda4271a83c30f0f3d0280b54305385d26d3",
+        "web": "ghcr.io/rdietsch/pmosuite-estimator-web@sha256:40153ccd883f944cdd2447c0532ee05e442c79732c08f905efc584ca249d521e"
+      },
+      "requires": {},
+      "min_upgrade_from": "1.9.6",
+      "migrations": {
+        "alembic_head": "91a1b2c3d4e5"
+      },
+      "severity": "feature",
+      "changelog": "changelogs/estimator/1.15.0.md"
+    },
+    {
       "id": "suite",
       "version": "3.37.7",
       "images": {
@@ -18,5 +33,5 @@
       "changelog": "changelogs/suite/3.37.7.md"
     }
   ],
-  "released_at": "2026-12-09T21:18:07Z"
+  "released_at": "2026-12-09T22:28:00Z"
 }
