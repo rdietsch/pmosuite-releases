@@ -19,21 +19,21 @@
     },
     {
       "id": "suite",
-      "version": "3.38.5",
+      "version": "3.38.8",
       "images": {
-        "api": "ghcr.io/rdietsch/pmosuite-api@sha256:9bf7522d69c2f5d9599b2116f479baf7ecdd4182debdb3eae854ac5726283705",
-        "web": "ghcr.io/rdietsch/pmosuite-web@sha256:493c648eab27415daea2c2e23f56ea03fc76e5a7dd5f0c69a20cafff64482160",
-        "timesheets_api": "ghcr.io/rdietsch/pmosuite-timesheets-api@sha256:b156435f9442c318cc8117fc7ce4dbec41ce76c134d65c42ad0c8d164cb6d362",
-        "timesheets_web": "ghcr.io/rdietsch/pmosuite-timesheets-web@sha256:e19e01a2ae78938d7e8a05f07d029d4528bc6f5ad011f608123ee0eb0bd26133",
-        "timeoff_api": "ghcr.io/rdietsch/pmosuite-timeoff-api@sha256:86b966f166279c82b53c90e75a7357d13023018c06fc7da8ff760058677ec9f0",
-        "timeoff_web": "ghcr.io/rdietsch/pmosuite-timeoff-web@sha256:391468d2236d10df42a5fe6f4839d1bed4f5c3a13b2111691d0d0a290977a105"
+        "api": "ghcr.io/rdietsch/pmosuite-api@sha256:4e155c796c873810fb2dfe04aaeac66ec12f9e3cae826e6aa46554c4d2a5b6a6",
+        "web": "ghcr.io/rdietsch/pmosuite-web@sha256:1083f92979b21e49613749432df45bf162a03a7a1c323e3a3d7ac4df7a1da82a",
+        "timesheets_api": "ghcr.io/rdietsch/pmosuite-timesheets-api@sha256:988810e592e6f8a65895da2352a98606a2fcf7fabf645911ce45a872c2872020",
+        "timesheets_web": "ghcr.io/rdietsch/pmosuite-timesheets-web@sha256:0889beb8b6e7894c21fc2e70b4402409ec2130c4ab177db97f614f4585b0d997",
+        "timeoff_api": "ghcr.io/rdietsch/pmosuite-timeoff-api@sha256:30da97c92bd802e8bf5b8ba0dd440bd62c000e01bb854a63aada133d45dd7871",
+        "timeoff_web": "ghcr.io/rdietsch/pmosuite-timeoff-web@sha256:93b0341c1b029d886bdc1bf9bbb91aba2ee35734e5910f36b4e789af9e3bd704"
       },
       "requires": {},
       "min_upgrade_from": "3.0.0",
       "migrations": {},
       "severity": "feature",
-      "changelog": "changelogs/suite/3.38.5.md"
+      "changelog": "changelogs/suite/3.38.8.md"
     }
   ],
-  "released_at": "2026-12-11T22:19:19Z"
+  "released_at": "2026-12-12T01:12:42Z"
 }
