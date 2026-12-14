@@ -19,21 +19,21 @@
     },
     {
       "id": "suite",
-      "version": "3.38.10",
+      "version": "3.39.0",
       "images": {
-        "api": "ghcr.io/rdietsch/pmosuite-api@sha256:fc31360ad122711fa68a01559c69ba3a129667c299fd352a6f739acc8a7f3e0f",
-        "web": "ghcr.io/rdietsch/pmosuite-web@sha256:b71f0f744dab8aa875dfc5ebee9d1d6255bc1c47653f17ce455d9d34ffa90b70",
-        "timesheets_api": "ghcr.io/rdietsch/pmosuite-timesheets-api@sha256:36802c45e7591fccf602ea507d2c29e00d70781be33f17fee748b85eead6c436",
-        "timesheets_web": "ghcr.io/rdietsch/pmosuite-timesheets-web@sha256:e26fd399031ff0bda8aef8a74a91bde4a2af8de345e9975e7981bf82392f3fbe",
-        "timeoff_api": "ghcr.io/rdietsch/pmosuite-timeoff-api@sha256:af613ef1f5380ad3d1b7ff88b88fc9247dd784bb7bdaf369fc2edfbc8f5b6e81",
-        "timeoff_web": "ghcr.io/rdietsch/pmosuite-timeoff-web@sha256:1a35055901ed91266ab63d4b3d6a8b5dc38e405d379c32bfd59f95d1e9a1325e"
+        "api": "ghcr.io/rdietsch/pmosuite-api@sha256:5de9ad3268984ca36859a843d65fccd274c42547d519b9d7c11a21df82e67665",
+        "web": "ghcr.io/rdietsch/pmosuite-web@sha256:6c12f5f9be76c95824eaa98556db111de73e5f22a083843726854941437f47a6",
+        "timesheets_api": "ghcr.io/rdietsch/pmosuite-timesheets-api@sha256:520af0b51c45e95b40a314ed1bc420b92c0caad3fa5335874dba278b1c9a28b3",
+        "timesheets_web": "ghcr.io/rdietsch/pmosuite-timesheets-web@sha256:c4e1ebf267d2c690a172a0f588e6512649ffcb4ea1b885bf9d516bec40ae55f8",
+        "timeoff_api": "ghcr.io/rdietsch/pmosuite-timeoff-api@sha256:6cd5b7c03227cee53359d95f414720809c3ed60c5ad85fce64dfb2a9dafe477f",
+        "timeoff_web": "ghcr.io/rdietsch/pmosuite-timeoff-web@sha256:0acd482729751507c5eb9322da36b548f9e8ec8331b1c9a1c97b95e3a41fd80c"
       },
       "requires": {},
       "min_upgrade_from": "3.0.0",
       "migrations": {},
       "severity": "feature",
-      "changelog": "changelogs/suite/3.38.10.md"
+      "changelog": "changelogs/suite/3.39.0.md"
     }
   ],
-  "released_at": "2026-12-12T17:03:48Z"
+  "released_at": "2026-12-14T14:00:03Z"
 }
